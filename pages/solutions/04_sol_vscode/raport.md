@@ -141,11 +141,11 @@ $$
 Całkując i uwzględniając prędkość początkową:
 
 $$
-\boxed{v_x(t)=v_0\cos\alpha,}
+v_x(t)=v_0\cos\alpha,
 $$
 
 $$
-\boxed{v_y(t)=v_0\sin\alpha-gt.}
+v_y(t)=v_0\sin\alpha-gt.
 $$
 
 ### 2.2. Równania położenia
@@ -169,7 +169,7 @@ $$
 Z warunku $x(0)=0$ wynika $C_x=0$, zatem:
 
 $$
-\boxed{x(t)=v_0\cos\alpha\cdot t.}
+x(t)=v_0\cos\alpha\cdot t.
 $$
 
 Analogicznie dla osi pionowej:
@@ -181,7 +181,7 @@ $$
 Z warunku $y(0)=0$ otrzymujemy $C_y=0$:
 
 $$
-\boxed{y(t)=v_0\sin\alpha\cdot t-\frac{1}{2}gt^2.}
+y(t)=v_0\sin\alpha\cdot t-\frac{1}{2}gt^2.
 $$
 
 ### 2.3. Równanie toru
@@ -201,7 +201,7 @@ $$
 Jest to równanie paraboli:
 
 $$
-\boxed{y(x)=x\tan\alpha-\frac{g}{2v_0^2\cos^2\alpha}x^2.}
+y(x)=x\tan\alpha-\frac{g}{2v_0^2\cos^2\alpha}x^2.
 $$
 
 W modelu bez oporu tor ruchu jest symetryczną parabolą, jeżeli punkt
@@ -222,7 +222,7 @@ $$
 $$
 
 $$
-\boxed{t_{\max}=\frac{v_0\sin\alpha}{g}.}
+t_{\max}=\frac{v_0\sin\alpha}{g}.
 $$
 
 Maksymalną wysokość otrzymujemy przez podstawienie tego czasu do $y(t)$:
@@ -234,7 +234,7 @@ $$
 Po uproszczeniu:
 
 $$
-\boxed{H_{\max}=\frac{v_0^2\sin^2\alpha}{2g}.}
+H_{\max}=\frac{v_0^2\sin^2\alpha}{2g}.
 $$
 
 ### 2.5. Czas lotu i zasięg
@@ -255,7 +255,7 @@ Rozwiązanie $t=0$ oznacza chwilę wyrzutu. Drugie rozwiązanie to czas
 lotu:
 
 $$
-\boxed{T=\frac{2v_0\sin\alpha}{g}.}
+T=\frac{2v_0\sin\alpha}{g}.
 $$
 
 Zasięg poziomy jest równy $x(T)$:
@@ -267,7 +267,7 @@ $$
 czyli:
 
 $$
-\boxed{R=\frac{v_0^2\sin(2\alpha)}{g}.}
+R=\frac{v_0^2\sin(2\alpha)}{g}.
 $$
 
 Wzór ten obowiązuje dla startu i lądowania na tej samej wysokości oraz
@@ -349,7 +349,7 @@ odpowiednio dużych szybkości często stosuje się model oporu
 kwadratowego:
 
 $$
-\boxed{\vec F_D=-\frac12\rho C_D A|\vec v|\vec v.}
+\vec F_D=-\frac12\rho C_D A|\vec v|\vec v.
 $$
 
 Znak minus oznacza, że siła oporu ma zwrot przeciwny do prędkości.
@@ -408,17 +408,17 @@ $$
 Ostatecznie:
 
 $$
-\boxed{
+
 \frac{dv_x}{dt}=-\frac{\rho C_D A}{2m}\sqrt{v_x^2+v_y^2}\,v_x
-}
+
 $$
 
 oraz:
 
 $$
-\boxed{
+
 \frac{dv_y}{dt}=-g-\frac{\rho C_D A}{2m}\sqrt{v_x^2+v_y^2}\,v_y.
-}
+
 $$
 
 Równania położenia pozostają następujące:
@@ -432,14 +432,14 @@ $$
 Cały model można zapisać jako układ czterech równań:
 
 $$
-\boxed{
+
 \begin{aligned}
 \dot{x} &= v_x,\\
 \dot{y} &= v_y,\\
 \dot{v}_x &= -k\sqrt{v_x^2+v_y^2}\,v_x,\\
 \dot{v}_y &= -g-k\sqrt{v_x^2+v_y^2}\,v_y,
 \end{aligned}
-}
+
 $$
 
 gdzie:
@@ -498,9 +498,9 @@ $$
 Po podstawieniu siły oporu:
 
 $$
-\boxed{
+
 \frac{dE_m}{dt}=-\frac12\rho C_D A v^3\le 0.
-}
+
 $$
 
 Energia mechaniczna maleje, ponieważ część energii jest rozpraszana w
