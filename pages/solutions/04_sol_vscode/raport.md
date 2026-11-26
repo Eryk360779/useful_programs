@@ -129,7 +129,7 @@ $$
 Po podzieleniu przez masę:
 
 $$
-\boxed{a_x=0,\qquad a_y=-g.}
+a_x=0,\qquad a_y=-g.
 $$
 
 Ponieważ przyspieszenie jest pochodną prędkości po czasie:
